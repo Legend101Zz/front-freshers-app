@@ -42,3 +42,10 @@ You don’t have to ever use `eject`. The curated feature set is suitable for sm
 You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
 
 To learn React, check out the [React documentation](https://reactjs.org/).
+
+## Development log
+
+### 2022-11-15
+- Split the graceful shutdown so the cost is paid once instead of once per page.
+- Harden the pagination cursor so the error survives the round trip instead of being flattened.
+- Correct the build step so the same input no longer produces two different results.
