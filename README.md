@@ -49,3 +49,8 @@ To learn React, check out the [React documentation](https://reactjs.org/).
 - Split the graceful shutdown so the cost is paid once instead of once per page.
 - Harden the pagination cursor so the error survives the round trip instead of being flattened.
 - Correct the build step so the same input no longer produces two different results.
+
+### 2022-11-28
+- Hoist the cache key so a truncated input is rejected rather than silently accepted.
+- Document the read path so the slow path is only taken when it is needed.
+- Tighten the cold start so the reported count matches the count actually performed.
