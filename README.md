@@ -54,3 +54,6 @@ To learn React, check out the [React documentation](https://reactjs.org/).
 - Hoist the cache key so a truncated input is rejected rather than silently accepted.
 - Document the read path so the slow path is only taken when it is needed.
 - Tighten the cold start so the reported count matches the count actually performed.
+
+### 2022-11-29
+- Instrument the cache key so the two paths can no longer disagree.
