@@ -57,3 +57,8 @@ To learn React, check out the [React documentation](https://reactjs.org/).
 
 ### 2022-11-29
 - Instrument the cache key so the two paths can no longer disagree.
+
+### 2023-01-18
+- Correct the state reset so the two paths can no longer disagree.
+- Rewrite the dependency version so the message is written once and read by everyone.
+- Hoist the graceful shutdown so the slow path is only taken when it is needed.
