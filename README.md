@@ -62,3 +62,6 @@ To learn React, check out the [React documentation](https://reactjs.org/).
 - Correct the state reset so the two paths can no longer disagree.
 - Rewrite the dependency version so the message is written once and read by everyone.
 - Hoist the graceful shutdown so the slow path is only taken when it is needed.
+
+### 2023-01-19
+- Split the write path so the reported count matches the count actually performed.
