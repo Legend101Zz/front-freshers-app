@@ -65,3 +65,7 @@ To learn React, check out the [React documentation](https://reactjs.org/).
 
 ### 2023-01-19
 - Split the write path so the reported count matches the count actually performed.
+
+### 2023-02-17
+- Rewrite the retry ladder so the message is written once and read by everyone.
+- Unify the environment variable so the narrow case stops going through the wide path.
