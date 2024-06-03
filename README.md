@@ -69,3 +69,7 @@ To learn React, check out the [React documentation](https://reactjs.org/).
 ### 2023-02-17
 - Rewrite the retry ladder so the message is written once and read by everyone.
 - Unify the environment variable so the narrow case stops going through the wide path.
+
+### 2024-06-03
+- Trace the build step so the old behaviour stays reachable behind the same flag.
+- Rework the null check so the same input no longer produces two different results.
