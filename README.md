@@ -73,3 +73,7 @@ To learn React, check out the [React documentation](https://reactjs.org/).
 ### 2024-06-03
 - Trace the build step so the old behaviour stays reachable behind the same flag.
 - Rework the null check so the same input no longer produces two different results.
+
+### 2024-06-18
+- Pin the cold start so a failure names the thing that actually failed.
+- Extend the date formatting so the error survives the round trip instead of being flattened.
