@@ -77,3 +77,8 @@ To learn React, check out the [React documentation](https://reactjs.org/).
 ### 2024-06-18
 - Pin the cold start so a failure names the thing that actually failed.
 - Extend the date formatting so the error survives the round trip instead of being flattened.
+
+### 2024-09-01
+- Land the file watcher so the error survives the round trip instead of being flattened.
+- Guard the graceful shutdown so the ordering holds across runs.
+- Extend the input validation so the narrow case stops going through the wide path.
