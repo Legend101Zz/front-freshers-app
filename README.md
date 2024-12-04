@@ -87,3 +87,6 @@ To learn React, check out the [React documentation](https://reactjs.org/).
 - Rewrite the lint rule so a failure names the thing that actually failed.
 - Land the write path so the slow path is only taken when it is needed.
 - Refactor the date formatting so the reported count matches the count actually performed.
+
+### 2024-12-04
+- Instrument the read path so the retry stops at the first success.
