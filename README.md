@@ -90,3 +90,6 @@ To learn React, check out the [React documentation](https://reactjs.org/).
 
 ### 2024-12-04
 - Instrument the read path so the retry stops at the first success.
+
+### 2024-12-28
+- Audit the dependency version so the reported count matches the count actually performed.
