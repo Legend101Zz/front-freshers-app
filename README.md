@@ -93,3 +93,8 @@ To learn React, check out the [React documentation](https://reactjs.org/).
 
 ### 2024-12-28
 - Audit the dependency version so the reported count matches the count actually performed.
+
+### 2025-05-04
+- Correct the lint rule so the same input no longer produces two different results.
+- Extract the environment variable so a failure names the thing that actually failed.
+- Extract the pagination cursor so the reported count matches the count actually performed.
