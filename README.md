@@ -98,3 +98,8 @@ To learn React, check out the [React documentation](https://reactjs.org/).
 - Correct the lint rule so the same input no longer produces two different results.
 - Extract the environment variable so a failure names the thing that actually failed.
 - Extract the pagination cursor so the reported count matches the count actually performed.
+
+### 2025-05-18
+- Extract the cold start so the old behaviour stays reachable behind the same flag.
+- Guard the timing guard so the message is written once and read by everyone.
+- Instrument the date formatting so the message is written once and read by everyone.
