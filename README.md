@@ -103,3 +103,6 @@ To learn React, check out the [React documentation](https://reactjs.org/).
 - Extract the cold start so the old behaviour stays reachable behind the same flag.
 - Guard the timing guard so the message is written once and read by everyone.
 - Instrument the date formatting so the message is written once and read by everyone.
+
+### 2025-12-06
+- Harden the date formatting so the narrow case stops going through the wide path.
